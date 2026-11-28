@@ -6,7 +6,7 @@
 }
 
 body{
-    background:#70e7f5;
+    background: radial-gradient(circle at top, #172554, #020617 65%);
     text-align: center;
 }
 
