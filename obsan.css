@@ -80,7 +80,8 @@ nav a:hover{
 
 .card{
     text-align: center;
-    background:rgb(240, 245, 245);
+    background: #111c38;
+    border: 2px solid #334155;
     width:700px;
     padding:20px;
     border-radius:15px;
